@@ -1,0 +1,295 @@
+@import "tailwindcss";
+
+/* Custom Romantic Color Palette */
+:root {
+  --deep-rose: #be123c;
+  --rose-600: #e11d48;
+  --rose-500: #f43f5e;
+  --rose-400: #fb7185;
+  --blush-pink: #fda4af;
+  --soft-pink: #fecdd3;
+  --pastel-rose: #ffe4e6;
+  --warm-cream: #fef3c7;
+  --soft-beige: #fdf4f5;
+  --ivory: #fffbeb;
+  --gold: #f59e0b;
+  --gold-light: #fcd34d;
+}
+
+/* Base Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: linear-gradient(135deg, var(--pastel-rose) 0%, var(--soft-beige) 50%, var(--warm-cream) 100%);
+  min-height: 100vh;
+  overflow-x: hidden;
+  color: #4a4a4a;
+}
+
+/* Font Classes */
+.font-handwritten {
+  font-family: 'Dancing Script', cursive;
+}
+
+.font-serif {
+  font-family: 'Playfair Display', serif;
+}
+
+.font-sans {
+  font-family: 'Inter', sans-serif;
+}
+
+/* Gradient Backgrounds */
+.gradient-romantic {
+  background: linear-gradient(135deg, var(--pastel-rose) 0%, var(--blush-pink) 50%, var(--soft-pink) 100%);
+}
+
+.gradient-warm {
+  background: linear-gradient(135deg, var(--warm-cream) 0%, var(--ivory) 50%, var(--soft-beige) 100%);
+}
+
+.gradient-love {
+  background: linear-gradient(135deg, var(--rose-500) 0%, var(--deep-rose) 100%);
+}
+
+/* Text Gradients */
+.text-gradient-love {
+  background: linear-gradient(135deg, var(--rose-500) 0%, var(--deep-rose) 50%, var(--rose-400) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Glow Effects */
+.glow-pink {
+  box-shadow: 0 0 20px rgba(251, 113, 133, 0.4),
+    0 0 40px rgba(251, 113, 133, 0.2),
+    0 0 60px rgba(251, 113, 133, 0.1);
+}
+
+.glow-rose {
+  box-shadow: 0 0 30px rgba(225, 29, 72, 0.3),
+    0 0 60px rgba(225, 29, 72, 0.2);
+}
+
+.text-glow {
+  text-shadow: 0 0 20px rgba(251, 113, 133, 0.5),
+    0 0 40px rgba(251, 113, 133, 0.3),
+    0 0 60px rgba(251, 113, 133, 0.2);
+}
+
+/* Animations */
+@keyframes pulse-heart {
+
+  0%,
+  100% {
+    transform: scale(1);
+  }
+
+  50% {
+    transform: scale(1.1);
+  }
+}
+
+@keyframes float {
+
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+
+  50% {
+    transform: translateY(-20px);
+  }
+}
+
+@keyframes float-slow {
+
+  0%,
+  100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+
+  50% {
+    transform: translateY(-30px) rotate(5deg);
+  }
+}
+
+@keyframes sparkle {
+
+  0%,
+  100% {
+    opacity: 0;
+    transform: scale(0);
+  }
+
+  50% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+@keyframes heartbeat {
+
+  0%,
+  100% {
+    transform: scale(1);
+  }
+
+  14% {
+    transform: scale(1.15);
+  }
+
+  28% {
+    transform: scale(1);
+  }
+
+  42% {
+    transform: scale(1.15);
+  }
+
+  70% {
+    transform: scale(1);
+  }
+}
+
+@keyframes rise {
+  0% {
+    opacity: 0;
+    transform: translateY(100px) scale(0);
+  }
+
+  50% {
+    opacity: 1;
+  }
+
+  100% {
+    opacity: 0;
+    transform: translateY(-100vh) scale(1);
+  }
+}
+
+.animate-pulse-heart {
+  animation: pulse-heart 2s ease-in-out infinite;
+}
+
+.animate-float {
+  animation: float 3s ease-in-out infinite;
+}
+
+.animate-float-slow {
+  animation: float-slow 6s ease-in-out infinite;
+}
+
+.animate-sparkle {
+  animation: sparkle 2s ease-in-out infinite;
+}
+
+.animate-heartbeat {
+  animation: heartbeat 1.5s ease-in-out infinite;
+}
+
+.animate-shimmer {
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.4), transparent);
+  background-size: 200% 100%;
+  animation: shimmer 2s infinite;
+}
+
+/* Paper Texture for Letter */
+.paper-texture {
+  background-color: var(--soft-beige);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='4' height='4' viewBox='0 0 4 4'%3E%3Cpath fill='%23d4a574' fill-opacity='0.1' d='M1 3h1v1H1V3zm2-2h1v1H3V1z'%3E%3C/path%3E%3C/svg%3E");
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1),
+    inset 0 0 100px rgba(255, 250, 240, 0.5);
+}
+
+/* Polaroid Style */
+.polaroid {
+  background: white;
+  padding: 15px 15px 50px 15px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15),
+    0 3px 10px rgba(0, 0, 0, 0.1);
+  transform: rotate(-2deg);
+  transition: all 0.3s ease;
+}
+
+.polaroid:hover {
+  transform: rotate(0deg) scale(1.05);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.2);
+}
+
+/* Glass Effect */
+.glass {
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.perspective-1000 {
+  perspective: 1000px;
+}
+
+/* Scrollbar Styling */
+/* Custom Scrollbar Utilities */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 6px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: var(--rose-400);
+  border-radius: 10px;
+  border: 2px solid transparent;
+  background-clip: content-box;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: var(--rose-600);
+  background-clip: content-box;
+}
+
+/* Hide Scrollbar Shorthand */
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.hide-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Responsive Typography */
+.text-responsive-xl {
+  font-size: clamp(2rem, 5vw, 4rem);
+}
+
+.text-responsive-2xl {
+  font-size: clamp(2.5rem, 6vw, 5rem);
+}
+
+.text-responsive-3xl {
+  font-size: clamp(3rem, 8vw, 7rem);
+}
